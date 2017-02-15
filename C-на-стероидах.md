@@ -1,1 +1,1 @@
-Welcome to the c-on-steroids wiki!
+# Страница курса по языку Си
